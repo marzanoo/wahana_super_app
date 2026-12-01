@@ -78,7 +78,7 @@ class _CallMeGAState extends State<CallMeGaScreen> {
       }
 
       await _controller!.loadRequest(
-        Uri.parse('http://124.243.134.244/callme'),
+        Uri.parse('https://wahanasupperapps.wahanaartha.com/callme/'),
         headers: {'Authorization': 'Bearer $token'},
       );
 

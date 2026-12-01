@@ -45,7 +45,7 @@ class _KpiScreenState extends State<KpiScreen> {
       await WebViewDownloadService.register(controller, context);
       _controller = controller;
       await controller.loadRequest(
-        Uri.parse('http://124.243.134.244/kpi'), // Ganti sesuai sub-app
+        Uri.parse('https://wahanasupperapps.wahanaartha.com/kpi-prod/'), // Ganti sesuai sub-app
         headers: {'Authorization': 'Bearer $token'},
       );
 

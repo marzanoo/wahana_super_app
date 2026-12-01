@@ -1,5 +1,5 @@
 class ApiConfig {
-  static const String baseUrl = 'http://124.243.134.244/superapp/api';
+  static const String baseUrl = 'https://wahanasupperapps.wahanaartha.com/superapp/api';
 
   static const String loginEndpoint = '/auth/login';
   static const String logoutEndpoint = '/auth/logout';

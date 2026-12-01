@@ -71,7 +71,7 @@ class _Audit6SScreenState extends State<Audit6SScreen> {
       }
 
       await _controller!.loadRequest(
-        Uri.parse('http://124.243.134.244/audit'),
+        Uri.parse('https://wahanasupperapps.wahanaartha.com/audit/'),
         headers: {'Authorization': 'Bearer $token'},
       );
 
